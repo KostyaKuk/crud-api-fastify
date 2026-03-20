@@ -1,0 +1,27 @@
+{
+  "name": "crud-api-fastify",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/KostyaKuk/crud-api-fastify#readme",
+  "bugs": {
+    "url": "https://github.com/KostyaKuk/crud-api-fastify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KostyaKuk/crud-api-fastify.git"
+  },
+  "license": "ISC",
+  "author": "Kukushkin",
+  "type": "module",
+  "main": "app.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "fastify": "^5.8.2",
+    "fastify-cli": "^7.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}
