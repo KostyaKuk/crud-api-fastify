@@ -1,0 +1,40 @@
+{
+  "name": "crud-api-fastify",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/KostyaKuk/crud-api-fastify#readme",
+  "bugs": {
+    "url": "https://github.com/KostyaKuk/crud-api-fastify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KostyaKuk/crud-api-fastify.git"
+  },
+  "license": "ISC",
+  "author": "Kukushkin",
+  "main": "server.ts",
+  "scripts": {
+    "start:dev": "nodemon --exec ts-node src/server.ts",
+    "start:prod": "npm run build && NODE_ENV=production node dist/server.js",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.2",
+    "fastify-cli": "^7.4.1",
+    "fastify-type-provider-zod": "^6.1.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.5.0",
+    "@types/supertest": "^7.2.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.2.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "vitest": "^4.1.0"
+  }
+}
