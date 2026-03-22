@@ -79,6 +79,21 @@ fastify.put('/api/products/:id', async (request, reply) => {
   return reply.status(200).send(validatedProduct);
 });
 
+fastify.setNotFoundHandler(async (request, reply) => {
+  return reply.status(404).send({ 
+    message: 'Route not found, Error 404',
+    path: request.url 
+  });
+});
+
+fastify.setErrorHandler(async (error, request, reply) => {
+  fastify.log.error(error);
+  
+  return reply.status(500).send({
+    message: 'Internal server error',
+    error: config.isDev ? (error as Error).message : undefined
+  });
+});
 
 
 const start = async () => {
